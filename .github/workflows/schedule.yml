@@ -3,7 +3,7 @@ name: update schedule
 on:
   schedule:
     - cron: "17 */2 * * *" # 避开整点高峰，整点的定时任务容易被 GitHub 延迟或丢弃
-  workflow_dispatch:  # ← 添加这行，允许手动触发测试
+  workflow_dispatch: # 允许手动触发测试
 
 permissions:
   contents: write
@@ -13,18 +13,14 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-
     strategy:
       matrix:
         node-version: [24.x]
-        # See supported Node.js release schedule at https://nodejs.org/en/about/releases/
-
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: true
           fetch-depth: 0
-
       - name: Use Node.js ${{ matrix.node-version }}
         uses: actions/setup-node@v4
         with:
@@ -37,7 +33,7 @@ jobs:
         id: pnpm-store
         shell: bash
         run: |
-            echo "STORE_PATH=$(pnpm store path --silent)" >> $GITHUB_OUTPUT
+          echo "STORE_PATH=$(pnpm store path --silent)" >> $GITHUB_OUTPUT
       - name: Setup pnpm cache
         uses: actions/cache@v3
         with:
@@ -52,37 +48,11 @@ jobs:
           CLOSE_SOURCE_PROXY: "true"
           IPTV_PROXY_IP_RANGES: ${{ vars.IPTV_PROXY_IP_RANGES }}
           IPTV_PROXY_PORT: ${{ vars.IPTV_PROXY_PORT }}
-      - run: sudo apt-get install -y tree
-
-      - name: Publish m3u (Cloudflare direct upload or empty commit)
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          PROJECT_NAME: ${{ vars.PROJECT_NAME || secrets.PROJECT_NAME }}
-        run: |
-          if [ -n "${CLOUDFLARE_API_TOKEN}" ]; then
-            pnpm static
-            tree m3u
-            npx wrangler pages deploy m3u --project-name="${PROJECT_NAME}"
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit --allow-empty -m "chore: schedule refresh (trigger Cloudflare Pages build)"
-          git push
-
-      # - name: "Jekyll theme"
-      #   run: mv ./_config.temp.yml ./m3u/_config.yml
-
-      # - name: Deploy
-      #   uses: peaceiris/actions-gh-pages@v3
-      #   with:
-      #     github_token: ${{ secrets.GITHUB_TOKEN }}
-      #     publish_dir: ./m3u
-      #     enable_jekyll: true
-      #     cname: m3u.ibert.me
-
-      # - name: discord
-      #   uses: HerbertHe/discord-action@v1
-      #   with:
-      #     webhook: ${{ secrets.DISCORD_WEBHOOK }}
-      #     message: ${{ github.repository }} has been successfullly updated, see https://m3u.ibert.me to get more.
+      - run: pnpm static
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./m3u
+          publish_branch: gh-pages
+          force_orphan: true
