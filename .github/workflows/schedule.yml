@@ -57,6 +57,12 @@ jobs:
             "sites": [],
             "lives": [
               {
+                "name": "合并源(酒店+zbds+clbug)",
+                "type": 0,
+                "url": "https://cenar2027.github.io/iptv-sources/live.m3u",
+                "epg": "https://cenar2027.github.io/iptv-sources/epg/pw-7/{date}/{name}.json"
+              },
+              {
                 "name": "国内频道",
                 "type": 0,
                 "url": "https://cenar2027.github.io/iptv-sources/txt/cn.txt",
@@ -79,10 +85,104 @@ jobs:
                 "type": 0,
                 "url": "https://cenar2027.github.io/iptv-sources/txt/zbds_ipv4.txt",
                 "epg": "https://cenar2027.github.io/iptv-sources/epg/pw-7/{date}/{name}.json"
+              },
+              {
+                "name": "clbug国内源",
+                "type": 0,
+                "url": "https://cenar2027.github.io/iptv-sources/txt/clbug_ipv4.txt",
+                "epg": "https://cenar2027.github.io/iptv-sources/epg/pw-7/{date}/{name}.json"
               }
             ]
           }
           JSON
+      - name: Fetch clbug sources and build merged playlist
+        run: |
+          set -euo pipefail
+          mkdir -p m3u/txt
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, re, os
+
+          BASE = "https://iptv.clbug.com/download.php"
+          UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+          CATS = ["央视频道", "卫视频道", "地方频道", "直播中国", "电影频道", "纪录频道", "综艺频道", "音乐频道", "戏曲频道", "体育频道", "儿童频道", "数字频道", "春晚频道", "解说频道", "游戏频道", "其他频道", "台湾频道", "香港频道", "澳门频道"]
+
+          def fetch(cat):
+              q = urllib.parse.urlencode({"type": "ipv4", "category": cat, "format": "m3u"})
+              req = urllib.request.Request(BASE + "?" + q, headers={"User-Agent": UA})
+              for attempt in range(3):
+                  try:
+                      return urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+                  except Exception as e:
+                      print(f"clbug fetch failed ({cat}, try {attempt + 1}): {e}")
+              return ""
+
+          def parse_m3u(text):
+              out, cur = [], None
+              for raw in text.splitlines():
+                  line = raw.strip()
+                  if line.startswith("#EXTINF"):
+                      cur = line
+                  elif line and not line.startswith("#") and cur:
+                      if line.startswith(("http://", "https://", "rtp://", "rtmp://")):
+                          out.append((cur, line))
+                      cur = None
+              return out
+
+          clbug = []
+          clbug_txt = []
+          seen = set()
+          for cat in CATS:
+              entries = parse_m3u(fetch(cat))
+              kept = []
+              for extinf, url in entries:
+                  if url in seen:
+                      continue
+                  seen.add(url)
+                  kept.append((extinf, url))
+                  clbug.append((extinf, url))
+              print(f"clbug {cat}: {len(kept)}")
+              if not kept:
+                  continue
+              clbug_txt.append(f"{cat},#genre#")
+              for extinf, url in kept:
+                  name = extinf.rsplit(",", 1)[-1].strip()
+                  clbug_txt.append(f"{name},{url}")
+              clbug_txt.append("")
+
+          with open("m3u/clbug_ipv4.m3u", "w", encoding="utf-8") as f:
+              f.write('#EXTM3U x-tvg-url="https://tv.whyun.com/epg/51zmt.xml"\n')
+              for extinf, url in clbug:
+                  f.write(extinf + "\n" + url + "\n")
+          with open("m3u/txt/clbug_ipv4.txt", "w", encoding="utf-8") as f:
+              f.write("\n".join(clbug_txt).strip() + "\n")
+
+          def read_entries(path):
+              if not os.path.exists(path):
+                  print(f"missing {path}, skipped")
+                  return []
+              with open(path, encoding="utf-8", errors="replace") as f:
+                  return parse_m3u(f.read())
+
+          merged, merged_seen = [], set()
+          for label, path in [("hotel_tvn", "m3u/hotel_tvn.m3u"), ("zbds", "m3u/zbds_ipv4.m3u")]:
+              entries = read_entries(path)
+              print(f"{label}: {len(entries)} entries")
+              for extinf, url in entries:
+                  if url not in merged_seen:
+                      merged_seen.add(url)
+                      merged.append((extinf, url))
+          for extinf, url in clbug:
+              if url not in merged_seen:
+                  merged_seen.add(url)
+                  merged.append((extinf, url))
+
+          with open("m3u/live.m3u", "w", encoding="utf-8") as f:
+              f.write('#EXTM3U x-tvg-url="https://tv.whyun.com/epg/51zmt.xml"\n')
+              for extinf, url in merged:
+                  f.write(extinf + "\n" + url + "\n")
+          print(f"clbug total: {len(clbug)}, merged live.m3u: {len(merged)} entries")
+          PY
+          ls -lh m3u/live.m3u m3u/clbug_ipv4.m3u m3u/txt/clbug_ipv4.txt
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         with:
