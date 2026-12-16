@@ -49,6 +49,40 @@ jobs:
           IPTV_PROXY_IP_RANGES: ${{ vars.IPTV_PROXY_IP_RANGES }}
           IPTV_PROXY_PORT: ${{ vars.IPTV_PROXY_PORT }}
       - run: pnpm static
+      - name: Generate live-only TVBox config
+        run: |
+          mkdir -p m3u/tvbox
+          cat > m3u/tvbox/live.json <<'JSON'
+          {
+            "sites": [],
+            "lives": [
+              {
+                "name": "国内频道",
+                "type": 0,
+                "url": "https://cenar2027.github.io/iptv-sources/txt/cn.txt",
+                "epg": "https://cenar2027.github.io/iptv-sources/epg/pw-7/{date}/{name}.json"
+              },
+              {
+                "name": "酒店源(多线路)",
+                "type": 0,
+                "url": "https://cenar2027.github.io/iptv-sources/txt/hotel_tvn.txt",
+                "epg": "https://cenar2027.github.io/iptv-sources/epg/pw-7/{date}/{name}.json"
+              },
+              {
+                "name": "全网频道(含海外)",
+                "type": 0,
+                "url": "https://cenar2027.github.io/iptv-sources/txt/all.txt",
+                "epg": "https://cenar2027.github.io/iptv-sources/epg/pw-7/{date}/{name}.json"
+              },
+              {
+                "name": "地方台/怀旧",
+                "type": 0,
+                "url": "https://cenar2027.github.io/iptv-sources/txt/zbds_ipv4.txt",
+                "epg": "https://cenar2027.github.io/iptv-sources/epg/pw-7/{date}/{name}.json"
+              }
+            ]
+          }
+          JSON
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         with:
