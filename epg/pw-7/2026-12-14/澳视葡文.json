@@ -1,0 +1,95 @@
+{
+  "channel": "澳视葡文",
+  "epg_data": [
+    {
+      "start": "10:30",
+      "end": "11:05",
+      "title": "Conferência de Imprensa do Conselho Executivo (Directo)"
+    },
+    {
+      "start": "11:05",
+      "end": "13:30",
+      "title": "RTPi Directo"
+    },
+    {
+      "start": "13:30",
+      "end": "14:30",
+      "title": "Telejornal RTPi (Diferido)"
+    },
+    {
+      "start": "14:30",
+      "end": "15:30",
+      "title": "RTPi Directo"
+    },
+    {
+      "start": "15:30",
+      "end": "16:10",
+      "title": "A Minha Geração"
+    },
+    {
+      "start": "16:10",
+      "end": "16:25",
+      "title": "Crescendo Com TianTian T1 - T4"
+    },
+    {
+      "start": "16:25",
+      "end": "17:00",
+      "title": "Os Smurfs"
+    },
+    {
+      "start": "17:00",
+      "end": "17:20",
+      "title": "Briko - Estreia"
+    },
+    {
+      "start": "17:20",
+      "end": "17:40",
+      "title": "Kody Kapow"
+    },
+    {
+      "start": "17:40",
+      "end": "18:30",
+      "title": "Mania de Você (Repetição)"
+    },
+    {
+      "start": "18:30",
+      "end": "19:15",
+      "title": "Parenthood: Uma História de Família T3"
+    },
+    {
+      "start": "19:15",
+      "end": "20:00",
+      "title": "A Fazenda"
+    },
+    {
+      "start": "20:00",
+      "end": "20:50",
+      "title": "Telejornal"
+    },
+    {
+      "start": "20:50",
+      "end": "21:40",
+      "title": "TDM Desporto"
+    },
+    {
+      "start": "21:40",
+      "end": "22:35",
+      "title": "Mania de Você"
+    },
+    {
+      "start": "22:35",
+      "end": "23:10",
+      "title": "TDM News"
+    },
+    {
+      "start": "23:10",
+      "end": "23:45",
+      "title": "Decisão Nacional"
+    },
+    {
+      "start": "23:45",
+      "end": "08:00",
+      "title": "RTPi Directo"
+    }
+  ]
+}

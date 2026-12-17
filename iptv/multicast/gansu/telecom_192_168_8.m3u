@@ -1,0 +1,579 @@
+#EXTM3U x-tvg-url="https://tv.whyun.com/epg/51zmt.xml"
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://tv-res.pages.dev/logo/cctv1.png" group-title="央视",CCTV1
+http://192.168.8.1:23234/rtp/239.255.30.101:8231
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://tv-res.pages.dev/logo/cctv2.png" group-title="央视",CCTV2
+http://192.168.8.1:23234/rtp/239.255.30.179:8231
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://tv-res.pages.dev/logo/cctv3.png" group-title="央视",CCTV3
+http://192.168.8.1:23234/rtp/239.255.29.12:8231
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://tv-res.pages.dev/logo/cctv4.png" group-title="央视",CCTV4
+http://192.168.8.1:23234/rtp/239.255.30.83:8231
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://tv-res.pages.dev/logo/cctv4.png" group-title="央视",CCTV4
+http://192.168.8.1:23234/rtp/239.255.30.3:8231
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://tv-res.pages.dev/logo/cctv5.png" group-title="央视",CCTV5
+http://192.168.8.1:23234/rtp/239.255.29.13:8231
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://tv-res.pages.dev/logo/cctv5+.png" group-title="央视",CCTV5+
+http://192.168.8.1:23234/rtp/239.255.30.184:8231
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://tv-res.pages.dev/logo/cctv6.png" group-title="央视",CCTV6
+http://192.168.8.1:23234/rtp/239.255.29.14:8231
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://tv-res.pages.dev/logo/cctv7.png" group-title="央视",CCTV7
+http://192.168.8.1:23234/rtp/239.255.30.178:8231
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://tv-res.pages.dev/logo/cctv8.png" group-title="央视",CCTV8
+http://192.168.8.1:23234/rtp/239.255.29.15:8231
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://tv-res.pages.dev/logo/cctv9.png" group-title="央视",CCTV9
+http://192.168.8.1:23234/rtp/239.255.30.180:8231
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://tv-res.pages.dev/logo/cctv10.png" group-title="央视",CCTV10
+http://192.168.8.1:23234/rtp/239.255.30.181:8231
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://tv-res.pages.dev/logo/cctv10.png" group-title="央视",CCTV10
+http://192.168.8.1:23234/rtp/239.255.30.10:8231
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://tv-res.pages.dev/logo/cctv11.png" group-title="央视",CCTV11
+http://192.168.8.1:23234/rtp/239.255.30.62:8231
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://tv-res.pages.dev/logo/cctv12.png" group-title="央视",CCTV12
+http://192.168.8.1:23234/rtp/239.255.30.182:8231
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://tv-res.pages.dev/logo/cctv13.png" group-title="央视",CCTV13
+http://192.168.8.1:23234/rtp/239.255.29.28:8231
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://tv-res.pages.dev/logo/cctv14.png" group-title="央视",CCTV14
+http://192.168.8.1:23234/rtp/239.255.30.183:8231
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://tv-res.pages.dev/logo/cctv15.png" group-title="央视",CCTV15
+http://192.168.8.1:23234/rtp/239.255.30.68:8231
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://tv-res.pages.dev/logo/cctv16.png" group-title="央视",CCTV16
+http://192.168.8.1:23234/rtp/239.255.30.88:8231
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://tv-res.pages.dev/logo/cctv17.png" group-title="央视",CCTV17
+http://192.168.8.1:23234/rtp/239.255.30.96:8231
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://tv-res.pages.dev/logo/安徽卫视.png" group-title="卫视",安徽卫视
+http://192.168.8.1:23234/rtp/239.255.30.84:8231
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://tv-res.pages.dev/logo/北京卫视.png" group-title="卫视",北京卫视
+http://192.168.8.1:23234/rtp/239.255.30.133:8231
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://tv-res.pages.dev/logo/北京卫视.png" group-title="卫视",北京卫视
+http://192.168.8.1:23234/rtp/239.255.29.53:8231
+#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="https://tv-res.pages.dev/logo/北京卫视4K.png" group-title="卫视",北京卫视4K
+http://192.168.8.1:23234/rtp/239.255.29.53:8231
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://tv-res.pages.dev/logo/重庆卫视.png" group-title="卫视",重庆卫视
+http://192.168.8.1:23234/rtp/239.255.30.89:8231
+#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" tvg-logo="https://tv-res.pages.dev/logo/重庆卫视4K.png" group-title="卫视",重庆卫视4K
+http://192.168.8.1:23234/rtp/239.255.29.88:8231
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://tv-res.pages.dev/logo/东方卫视.png" group-title="卫视",东方卫视
+http://192.168.8.1:23234/rtp/239.255.30.130:8231
+#EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="https://tv-res.pages.dev/logo/东方卫视4K.png" group-title="卫视",东方卫视4K
+http://192.168.8.1:23234/rtp/239.255.29.79:8231
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://tv-res.pages.dev/logo/甘肃卫视.png" group-title="卫视",甘肃卫视
+http://192.168.8.1:23234/rtp/239.255.30.249:8231
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://tv-res.pages.dev/logo/甘肃卫视.png" group-title="卫视",甘肃卫视
+http://192.168.8.1:23234/rtp/239.255.30.12:8231
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://tv-res.pages.dev/logo/广东卫视.png" group-title="卫视",广东卫视
+http://192.168.8.1:23234/rtp/239.255.30.134:8231
+#EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://tv-res.pages.dev/logo/广东卫视4K.png" group-title="卫视",广东卫视4K
+http://192.168.8.1:23234/rtp/239.255.30.153:8231
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://tv-res.pages.dev/logo/广西卫视.png" group-title="卫视",广西卫视
+http://192.168.8.1:23234/rtp/239.255.29.4:8231
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://tv-res.pages.dev/logo/贵州卫视.png" group-title="卫视",贵州卫视
+http://192.168.8.1:23234/rtp/239.255.30.98:8231
+#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" tvg-logo="https://tv-res.pages.dev/logo/贵州卫视4K.png" group-title="卫视",贵州卫视4K
+http://192.168.8.1:23234/rtp/239.255.29.86:8231
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://tv-res.pages.dev/logo/海南卫视.png" group-title="卫视",海南卫视
+http://192.168.8.1:23234/rtp/239.255.30.99:8231
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://tv-res.pages.dev/logo/河北卫视.png" group-title="卫视",河北卫视
+http://192.168.8.1:23234/rtp/239.255.30.85:8231
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://tv-res.pages.dev/logo/河南卫视.png" group-title="卫视",河南卫视
+http://192.168.8.1:23234/rtp/239.255.29.3:8231
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://tv-res.pages.dev/logo/黑龙江卫视.png" group-title="卫视",黑龙江卫视
+http://192.168.8.1:23234/rtp/239.255.30.137:8231
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://tv-res.pages.dev/logo/湖北卫视.png" group-title="卫视",湖北卫视
+http://192.168.8.1:23234/rtp/239.255.30.138:8231
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://tv-res.pages.dev/logo/湖南卫视.png" group-title="卫视",湖南卫视
+http://192.168.8.1:23234/rtp/239.255.30.136:8231
+#EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" tvg-logo="https://tv-res.pages.dev/logo/湖南卫视4K.png" group-title="卫视",湖南卫视4K
+http://192.168.8.1:23234/rtp/239.255.29.76:8231
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://tv-res.pages.dev/logo/吉林卫视.png" group-title="卫视",吉林卫视
+http://192.168.8.1:23234/rtp/239.255.29.5:8231
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://tv-res.pages.dev/logo/江苏卫视.png" group-title="卫视",江苏卫视
+http://192.168.8.1:23234/rtp/239.255.30.131:8231
+#EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="https://tv-res.pages.dev/logo/江苏卫视4K.png" group-title="卫视",江苏卫视4K
+http://192.168.8.1:23234/rtp/239.255.29.77:8231
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://tv-res.pages.dev/logo/江西卫视.png" group-title="卫视",江西卫视
+http://192.168.8.1:23234/rtp/239.255.30.71:8231
+#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" tvg-logo="https://tv-res.pages.dev/logo/江西卫视4K.png" group-title="卫视",江西卫视4K
+http://192.168.8.1:23234/rtp/239.255.29.89:8231
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://tv-res.pages.dev/logo/辽宁卫视.png" group-title="卫视",辽宁卫视
+http://192.168.8.1:23234/rtp/239.255.30.69:8231
+#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" tvg-logo="https://tv-res.pages.dev/logo/辽宁卫视4K.png" group-title="卫视",辽宁卫视4K
+http://192.168.8.1:23234/rtp/239.255.29.87:8231
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://tv-res.pages.dev/logo/内蒙古卫视.png" group-title="卫视",内蒙古卫视
+http://192.168.8.1:23234/rtp/239.255.30.43:8231
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://tv-res.pages.dev/logo/宁夏卫视.png" group-title="卫视",宁夏卫视
+http://192.168.8.1:23234/rtp/239.255.29.69:8231
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://tv-res.pages.dev/logo/青海卫视.png" group-title="卫视",青海卫视
+http://192.168.8.1:23234/rtp/239.255.29.73:8231
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://tv-res.pages.dev/logo/青海卫视.png" group-title="卫视",青海卫视
+http://192.168.8.1:23234/rtp/239.255.30.41:8231
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://tv-res.pages.dev/logo/山东卫视.png" group-title="卫视",山东卫视
+http://192.168.8.1:23234/rtp/239.255.30.139:8231
+#EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://tv-res.pages.dev/logo/山东卫视4K.png" group-title="卫视",山东卫视4K
+http://192.168.8.1:23234/rtp/239.255.29.81:8231
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://tv-res.pages.dev/logo/山西卫视.png" group-title="卫视",山西卫视
+http://192.168.8.1:23234/rtp/239.255.29.74:8231
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://tv-res.pages.dev/logo/山西卫视.png" group-title="卫视",山西卫视
+http://192.168.8.1:23234/rtp/239.255.30.19:8231
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://tv-res.pages.dev/logo/陕西卫视.png" group-title="卫视",陕西卫视
+http://192.168.8.1:23234/rtp/239.255.29.75:8231
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://tv-res.pages.dev/logo/陕西卫视.png" group-title="卫视",陕西卫视
+http://192.168.8.1:23234/rtp/239.255.30.25:8231
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://tv-res.pages.dev/logo/深圳卫视.png" group-title="卫视",深圳卫视
+http://192.168.8.1:23234/rtp/239.255.30.135:8231
+#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://tv-res.pages.dev/logo/深圳卫视4K.png" group-title="卫视",深圳卫视4K
+http://192.168.8.1:23234/rtp/239.255.30.152:8231
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://tv-res.pages.dev/logo/四川卫视.png" group-title="卫视",四川卫视
+http://192.168.8.1:23234/rtp/239.255.30.91:8231
+#EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="https://tv-res.pages.dev/logo/四川卫视4K.png" group-title="卫视",四川卫视4K
+http://192.168.8.1:23234/rtp/239.255.29.80:8231
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://tv-res.pages.dev/logo/天津卫视.png" group-title="卫视",天津卫视
+http://192.168.8.1:23234/rtp/239.255.30.67:8231
+#EXTINF:-1 tvg-id="天津卫视4K" tvg-name="天津卫视4K" tvg-logo="https://tv-res.pages.dev/logo/天津卫视4K.png" group-title="卫视",天津卫视4K
+http://192.168.8.1:23234/rtp/239.255.29.90:8231
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://tv-res.pages.dev/logo/西藏卫视.png" group-title="卫视",西藏卫视
+http://192.168.8.1:23234/rtp/239.255.29.70:8231
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://tv-res.pages.dev/logo/西藏卫视.png" group-title="卫视",西藏卫视
+http://192.168.8.1:23234/rtp/239.255.30.42:8231
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://tv-res.pages.dev/logo/新疆卫视.png" group-title="卫视",新疆卫视
+http://192.168.8.1:23234/rtp/239.255.29.71:8231
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://tv-res.pages.dev/logo/新疆卫视.png" group-title="卫视",新疆卫视
+http://192.168.8.1:23234/rtp/239.255.30.44:8231
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://tv-res.pages.dev/logo/云南卫视.png" group-title="卫视",云南卫视
+http://192.168.8.1:23234/rtp/239.255.29.2:8231
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://tv-res.pages.dev/logo/浙江卫视.png" group-title="卫视",浙江卫视
+http://192.168.8.1:23234/rtp/239.255.30.132:8231
+#EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="https://tv-res.pages.dev/logo/浙江卫视4K.png" group-title="卫视",浙江卫视4K
+http://192.168.8.1:23234/rtp/239.255.29.78:8231
+#EXTINF:-1 tvg-id="北京kaku少儿" tvg-name="北京kaku少儿" tvg-logo="https://tv-res.pages.dev/logo/北京kaku少儿.png" group-title="地方",北京kaku少儿
+http://192.168.8.1:23234/rtp/239.255.29.38:8231
+#EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="https://tv-res.pages.dev/logo/东方财经.png" group-title="地方",东方财经
+http://192.168.8.1:23234/rtp/239.255.29.43:8231
+#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://tv-res.pages.dev/logo/五星体育.png" group-title="地方",五星体育
+http://192.168.8.1:23234/rtp/239.255.30.169:8231
+#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://tv-res.pages.dev/logo/五星体育.png" group-title="地方",五星体育
+http://192.168.8.1:23234/rtp/239.255.29.45:8231
+#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://tv-res.pages.dev/logo/哈哈炫动.png" group-title="地方",哈哈炫动
+http://192.168.8.1:23234/rtp/239.255.29.37:8231
+#EXTINF:-1 tvg-id="上海纪实人文" tvg-name="上海纪实人文" tvg-logo="https://tv-res.pages.dev/logo/上海纪实人文.png" group-title="地方",上海纪实人文
+http://192.168.8.1:23234/rtp/239.255.30.176:8231
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://tv-res.pages.dev/logo/东南卫视.png" group-title="地方",东南卫视
+http://192.168.8.1:23234/rtp/239.255.30.86:8231
+#EXTINF:-1 tvg-id="甘肃经济" tvg-name="甘肃经济" tvg-logo="https://tv-res.pages.dev/logo/甘肃经济.png" group-title="地方",甘肃经济
+http://192.168.8.1:23234/rtp/239.255.30.253:8231
+#EXTINF:-1 tvg-id="甘肃少儿" tvg-name="甘肃少儿" tvg-logo="https://tv-res.pages.dev/logo/甘肃少儿.png" group-title="地方",甘肃少儿
+http://192.168.8.1:23234/rtp/239.255.30.254:8231
+#EXTINF:-1 tvg-id="甘肃科教" tvg-name="甘肃科教" tvg-logo="https://tv-res.pages.dev/logo/甘肃科教.png" group-title="地方",甘肃科教
+http://192.168.8.1:23234/rtp/239.255.30.252:8231
+#EXTINF:-1 tvg-id="广东嘉佳卡通" tvg-name="广东嘉佳卡通" tvg-logo="https://tv-res.pages.dev/logo/广东嘉佳卡通.png" group-title="地方",广东嘉佳卡通
+http://192.168.8.1:23234/rtp/239.255.30.65:8231
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://tv-res.pages.dev/logo/三沙卫视.png" group-title="地方",三沙卫视
+http://192.168.8.1:23234/rtp/239.255.29.46:8231
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://tv-res.pages.dev/logo/金鹰卡通.png" group-title="地方",金鹰卡通
+http://192.168.8.1:23234/rtp/239.255.30.38:8231
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://tv-res.pages.dev/logo/金鹰纪实.png" group-title="地方",金鹰纪实
+http://192.168.8.1:23234/rtp/239.255.29.39:8231
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://tv-res.pages.dev/logo/兵团卫视.png" group-title="地方",兵团卫视
+http://192.168.8.1:23234/rtp/239.255.29.72:8231
+#EXTINF:-1 tvg-id="CETV" tvg-name="CETV" tvg-logo="https://tv-res.pages.dev/logo/CETV.png" group-title="教育",CETV
+http://192.168.8.1:23234/rtp/239.255.30.246:8231
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="https://tv-res.pages.dev/logo/CETV1.png" group-title="教育",CETV1
+http://192.168.8.1:23234/rtp/239.255.30.90:8231
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="https://tv-res.pages.dev/logo/CETV2.png" group-title="教育",CETV2
+http://192.168.8.1:23234/rtp/239.255.30.46:8231
+#EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="https://tv-res.pages.dev/logo/CETV4.png" group-title="教育",CETV4
+http://192.168.8.1:23234/rtp/239.255.29.51:8231
+#EXTINF:-1 tvg-id="凤凰卫视中文台" tvg-name="凤凰卫视中文台" tvg-logo="https://tv-res.pages.dev/logo/凤凰卫视中文台.png" group-title="台港澳",凤凰卫视中文台
+http://192.168.8.1:23234/rtp/239.255.30.50:8231
+#EXTINF:-1 tvg-id="凤凰卫视资讯台" tvg-name="凤凰卫视资讯台" tvg-logo="https://tv-res.pages.dev/logo/凤凰卫视资讯台.png" group-title="台港澳",凤凰卫视资讯台
+http://192.168.8.1:23234/rtp/239.255.30.70:8231
+#EXTINF:-1 tvg-id="凤凰卫视香港台" tvg-name="凤凰卫视香港台" tvg-logo="https://tv-res.pages.dev/logo/凤凰卫视香港台.png" group-title="台港澳",凤凰卫视香港台
+http://192.168.8.1:23234/rtp/239.255.30.123:8231
+#EXTINF:-1 tvg-id="4K" tvg-name="4K" tvg-logo="https://tv-res.pages.dev/logo/4K.png" group-title="其它",4K
+http://192.168.8.1:23234/rtp/239.255.29.65:8231
+#EXTINF:-1 tvg-id="4K" tvg-name="4K" tvg-logo="https://tv-res.pages.dev/logo/4K.png" group-title="其它",4K
+http://192.168.8.1:23234/rtp/239.255.29.66:8231
+#EXTINF:-1 tvg-id="56号" tvg-name="56号" tvg-logo="https://tv-res.pages.dev/logo/56号.png" group-title="其它",56号
+http://192.168.8.1:23234/rtp/239.255.29.56:8231
+#EXTINF:-1 tvg-id="58号" tvg-name="58号" tvg-logo="https://tv-res.pages.dev/logo/58号.png" group-title="其它",58号
+http://192.168.8.1:23234/rtp/239.255.29.58:8231
+#EXTINF:-1 tvg-id="59号" tvg-name="59号" tvg-logo="https://tv-res.pages.dev/logo/59号.png" group-title="其它",59号
+http://192.168.8.1:23234/rtp/239.255.29.59:8231
+#EXTINF:-1 tvg-id="60号" tvg-name="60号" tvg-logo="https://tv-res.pages.dev/logo/60号.png" group-title="其它",60号
+http://192.168.8.1:23234/rtp/239.255.29.60:8231
+#EXTINF:-1 tvg-id="61号" tvg-name="61号" tvg-logo="https://tv-res.pages.dev/logo/61号.png" group-title="其它",61号
+http://192.168.8.1:23234/rtp/239.255.29.61:8231
+#EXTINF:-1 tvg-id="62号" tvg-name="62号" tvg-logo="https://tv-res.pages.dev/logo/62号.png" group-title="其它",62号
+http://192.168.8.1:23234/rtp/239.255.29.62:8231
+#EXTINF:-1 tvg-id="63号" tvg-name="63号" tvg-logo="https://tv-res.pages.dev/logo/63号.png" group-title="其它",63号
+http://192.168.8.1:23234/rtp/239.255.29.63:8231
+#EXTINF:-1 tvg-id="64号" tvg-name="64号" tvg-logo="https://tv-res.pages.dev/logo/64号.png" group-title="其它",64号
+http://192.168.8.1:23234/rtp/239.255.29.64:8231
+#EXTINF:-1 tvg-id="80号" tvg-name="80号" tvg-logo="https://tv-res.pages.dev/logo/80号.png" group-title="其它",80号
+http://192.168.8.1:23234/rtp/239.255.30.80:8231
+#EXTINF:-1 tvg-id="147号" tvg-name="147号" tvg-logo="https://tv-res.pages.dev/logo/147号.png" group-title="其它",147号
+http://192.168.8.1:23234/rtp/239.255.30.147:8231
+#EXTINF:-1 tvg-id="170号" tvg-name="170号" tvg-logo="https://tv-res.pages.dev/logo/170号.png" group-title="其它",170号
+http://192.168.8.1:23234/rtp/239.255.30.170:8231
+#EXTINF:-1 tvg-id="171号" tvg-name="171号" tvg-logo="https://tv-res.pages.dev/logo/171号.png" group-title="其它",171号
+http://192.168.8.1:23234/rtp/239.255.30.171:8231
+#EXTINF:-1 tvg-id="172号" tvg-name="172号" tvg-logo="https://tv-res.pages.dev/logo/172号.png" group-title="其它",172号
+http://192.168.8.1:23234/rtp/239.255.30.172:8231
+#EXTINF:-1 tvg-id="173号" tvg-name="173号" tvg-logo="https://tv-res.pages.dev/logo/173号.png" group-title="其它",173号
+http://192.168.8.1:23234/rtp/239.255.30.173:8231
+#EXTINF:-1 tvg-id="200号" tvg-name="200号" tvg-logo="https://tv-res.pages.dev/logo/200号.png" group-title="其它",200号
+http://192.168.8.1:23234/rtp/239.255.30.200:8231
+#EXTINF:-1 tvg-id="201号" tvg-name="201号" tvg-logo="https://tv-res.pages.dev/logo/201号.png" group-title="其它",201号
+http://192.168.8.1:23234/rtp/239.255.30.201:8231
+#EXTINF:-1 tvg-id="5号" tvg-name="5号" tvg-logo="https://tv-res.pages.dev/logo/5号.png" group-title="其它",5号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.5:8231
+#EXTINF:-1 tvg-id="6号" tvg-name="6号" tvg-logo="https://tv-res.pages.dev/logo/6号.png" group-title="其它",6号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.6:8231
+#EXTINF:-1 tvg-id="11号" tvg-name="11号" tvg-logo="https://tv-res.pages.dev/logo/11号.png" group-title="其它",11号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.11:8231
+#EXTINF:-1 tvg-id="13号" tvg-name="13号" tvg-logo="https://tv-res.pages.dev/logo/13号.png" group-title="其它",13号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.13:8231
+#EXTINF:-1 tvg-id="14号" tvg-name="14号" tvg-logo="https://tv-res.pages.dev/logo/14号.png" group-title="其它",14号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.14:8231
+#EXTINF:-1 tvg-id="15号" tvg-name="15号" tvg-logo="https://tv-res.pages.dev/logo/15号.png" group-title="其它",15号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.15:8231
+#EXTINF:-1 tvg-id="16号" tvg-name="16号" tvg-logo="https://tv-res.pages.dev/logo/16号.png" group-title="其它",16号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.16:8231
+#EXTINF:-1 tvg-id="17号" tvg-name="17号" tvg-logo="https://tv-res.pages.dev/logo/17号.png" group-title="其它",17号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.17:8231
+#EXTINF:-1 tvg-id="18号" tvg-name="18号" tvg-logo="https://tv-res.pages.dev/logo/18号.png" group-title="其它",18号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.18:8231
+#EXTINF:-1 tvg-id="20号" tvg-name="20号" tvg-logo="https://tv-res.pages.dev/logo/20号.png" group-title="其它",20号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.20:8231
+#EXTINF:-1 tvg-id="21号" tvg-name="21号" tvg-logo="https://tv-res.pages.dev/logo/21号.png" group-title="其它",21号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.21:8231
+#EXTINF:-1 tvg-id="22号" tvg-name="22号" tvg-logo="https://tv-res.pages.dev/logo/22号.png" group-title="其它",22号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.22:8231
+#EXTINF:-1 tvg-id="23号" tvg-name="23号" tvg-logo="https://tv-res.pages.dev/logo/23号.png" group-title="其它",23号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.23:8231
+#EXTINF:-1 tvg-id="24号" tvg-name="24号" tvg-logo="https://tv-res.pages.dev/logo/24号.png" group-title="其它",24号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.24:8231
+#EXTINF:-1 tvg-id="26号" tvg-name="26号" tvg-logo="https://tv-res.pages.dev/logo/26号.png" group-title="其它",26号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.26:8231
+#EXTINF:-1 tvg-id="27号" tvg-name="27号" tvg-logo="https://tv-res.pages.dev/logo/27号.png" group-title="其它",27号[768*576]
+http://192.168.8.1:23234/rtp/239.255.29.27:8231
+#EXTINF:-1 tvg-id="27号" tvg-name="27号" tvg-logo="https://tv-res.pages.dev/logo/27号.png" group-title="其它",27号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.27:8231
+#EXTINF:-1 tvg-id="28号" tvg-name="28号" tvg-logo="https://tv-res.pages.dev/logo/28号.png" group-title="其它",28号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.28:8231
+#EXTINF:-1 tvg-id="29号" tvg-name="29号" tvg-logo="https://tv-res.pages.dev/logo/29号.png" group-title="其它",29号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.29:8231
+#EXTINF:-1 tvg-id="30号" tvg-name="30号" tvg-logo="https://tv-res.pages.dev/logo/30号.png" group-title="其它",30号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.30:8231
+#EXTINF:-1 tvg-id="31号" tvg-name="31号" tvg-logo="https://tv-res.pages.dev/logo/31号.png" group-title="其它",31号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.31:8231
+#EXTINF:-1 tvg-id="32号" tvg-name="32号" tvg-logo="https://tv-res.pages.dev/logo/32号.png" group-title="其它",32号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.32:8231
+#EXTINF:-1 tvg-id="33号" tvg-name="33号" tvg-logo="https://tv-res.pages.dev/logo/33号.png" group-title="其它",33号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.33:8231
+#EXTINF:-1 tvg-id="34号" tvg-name="34号" tvg-logo="https://tv-res.pages.dev/logo/34号.png" group-title="其它",34号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.34:8231
+#EXTINF:-1 tvg-id="35号" tvg-name="35号" tvg-logo="https://tv-res.pages.dev/logo/35号.png" group-title="其它",35号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.35:8231
+#EXTINF:-1 tvg-id="36号" tvg-name="36号" tvg-logo="https://tv-res.pages.dev/logo/36号.png" group-title="其它",36号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.36:8231
+#EXTINF:-1 tvg-id="40号" tvg-name="40号" tvg-logo="https://tv-res.pages.dev/logo/40号.png" group-title="其它",40号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.40:8231
+#EXTINF:-1 tvg-id="45号" tvg-name="45号" tvg-logo="https://tv-res.pages.dev/logo/45号.png" group-title="其它",45号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.45:8231
+#EXTINF:-1 tvg-id="48号" tvg-name="48号" tvg-logo="https://tv-res.pages.dev/logo/48号.png" group-title="其它",48号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.48:8231
+#EXTINF:-1 tvg-id="54号" tvg-name="54号" tvg-logo="https://tv-res.pages.dev/logo/54号.png" group-title="其它",54号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.54:8231
+#EXTINF:-1 tvg-id="55号" tvg-name="55号" tvg-logo="https://tv-res.pages.dev/logo/55号.png" group-title="其它",55号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.55:8231
+#EXTINF:-1 tvg-id="56号" tvg-name="56号" tvg-logo="https://tv-res.pages.dev/logo/56号.png" group-title="其它",56号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.56:8231
+#EXTINF:-1 tvg-id="60号" tvg-name="60号" tvg-logo="https://tv-res.pages.dev/logo/60号.png" group-title="其它",60号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.60:8231
+#EXTINF:-1 tvg-id="61号" tvg-name="61号" tvg-logo="https://tv-res.pages.dev/logo/61号.png" group-title="其它",61号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.61:8231
+#EXTINF:-1 tvg-id="64号" tvg-name="64号" tvg-logo="https://tv-res.pages.dev/logo/64号.png" group-title="其它",64号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.64:8231
+#EXTINF:-1 tvg-id="66号" tvg-name="66号" tvg-logo="https://tv-res.pages.dev/logo/66号.png" group-title="其它",66号[720*576]
+http://192.168.8.1:23234/rtp/239.255.30.66:8231
+#EXTINF:-1 tvg-id="75号" tvg-name="75号" tvg-logo="https://tv-res.pages.dev/logo/75号.png" group-title="其它",75号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.75:8231
+#EXTINF:-1 tvg-id="77号" tvg-name="77号" tvg-logo="https://tv-res.pages.dev/logo/77号.png" group-title="其它",77号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.77:8231
+#EXTINF:-1 tvg-id="79号" tvg-name="79号" tvg-logo="https://tv-res.pages.dev/logo/79号.png" group-title="其它",79号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.79:8231
+#EXTINF:-1 tvg-id="95号" tvg-name="95号" tvg-logo="https://tv-res.pages.dev/logo/95号.png" group-title="其它",95号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.95:8231
+#EXTINF:-1 tvg-id="110号" tvg-name="110号" tvg-logo="https://tv-res.pages.dev/logo/110号.png" group-title="其它",110号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.110:8231
+#EXTINF:-1 tvg-id="111号" tvg-name="111号" tvg-logo="https://tv-res.pages.dev/logo/111号.png" group-title="其它",111号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.111:8231
+#EXTINF:-1 tvg-id="112号" tvg-name="112号" tvg-logo="https://tv-res.pages.dev/logo/112号.png" group-title="其它",112号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.112:8231
+#EXTINF:-1 tvg-id="113号" tvg-name="113号" tvg-logo="https://tv-res.pages.dev/logo/113号.png" group-title="其它",113号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.113:8231
+#EXTINF:-1 tvg-id="114号" tvg-name="114号" tvg-logo="https://tv-res.pages.dev/logo/114号.png" group-title="其它",114号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.114:8231
+#EXTINF:-1 tvg-id="126号" tvg-name="126号" tvg-logo="https://tv-res.pages.dev/logo/126号.png" group-title="其它",126号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.126:8231
+#EXTINF:-1 tvg-id="145号" tvg-name="145号" tvg-logo="https://tv-res.pages.dev/logo/145号.png" group-title="其它",145号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.145:8231
+#EXTINF:-1 tvg-id="146号" tvg-name="146号" tvg-logo="https://tv-res.pages.dev/logo/146号.png" group-title="其它",146号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.146:8231
+#EXTINF:-1 tvg-id="148号" tvg-name="148号" tvg-logo="https://tv-res.pages.dev/logo/148号.png" group-title="其它",148号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.148:8231
+#EXTINF:-1 tvg-id="177号" tvg-name="177号" tvg-logo="https://tv-res.pages.dev/logo/177号.png" group-title="其它",177号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.177:8231
+#EXTINF:-1 tvg-id="239号" tvg-name="239号" tvg-logo="https://tv-res.pages.dev/logo/239号.png" group-title="其它",239号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.239:8231
+#EXTINF:-1 tvg-id="240号" tvg-name="240号" tvg-logo="https://tv-res.pages.dev/logo/240号.png" group-title="其它",240号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.240:8231
+#EXTINF:-1 tvg-id="241号" tvg-name="241号" tvg-logo="https://tv-res.pages.dev/logo/241号.png" group-title="其它",241号[768*576]
+http://192.168.8.1:23234/rtp/239.255.30.241:8231
+#EXTINF:-1 tvg-id="242号" tvg-name="242号" tvg-logo="https://tv-res.pages.dev/logo/242号.png" group-title="其它",242号[785*576]
+http://192.168.8.1:23234/rtp/239.255.30.242:8231
+#EXTINF:-1 tvg-id="37号" tvg-name="37号" tvg-logo="https://tv-res.pages.dev/logo/37号.png" group-title="其它",37号[1047*576]
+http://192.168.8.1:23234/rtp/239.255.30.37:8231
+#EXTINF:-1 tvg-id="47号" tvg-name="47号" tvg-logo="https://tv-res.pages.dev/logo/47号.png" group-title="其它",47号[1280*576]
+http://192.168.8.1:23234/rtp/239.255.30.47:8231
+#EXTINF:-1 tvg-id="129号" tvg-name="129号" tvg-logo="https://tv-res.pages.dev/logo/129号.png" group-title="其它",129号[1047*576]
+http://192.168.8.1:23234/rtp/239.255.30.129:8231
+#EXTINF:-1 tvg-id="154号" tvg-name="154号" tvg-logo="https://tv-res.pages.dev/logo/154号.png" group-title="其它",154号[1024*576]
+http://192.168.8.1:23234/rtp/239.255.30.154:8231
+#EXTINF:-1 tvg-id="155号" tvg-name="155号" tvg-logo="https://tv-res.pages.dev/logo/155号.png" group-title="其它",155号[1024*576]
+http://192.168.8.1:23234/rtp/239.255.30.155:8231
+#EXTINF:-1 tvg-id="156号" tvg-name="156号" tvg-logo="https://tv-res.pages.dev/logo/156号.png" group-title="其它",156号[1024*576]
+http://192.168.8.1:23234/rtp/239.255.30.156:8231
+#EXTINF:-1 tvg-id="157号" tvg-name="157号" tvg-logo="https://tv-res.pages.dev/logo/157号.png" group-title="其它",157号[1024*576]
+http://192.168.8.1:23234/rtp/239.255.30.157:8231
+#EXTINF:-1 tvg-id="158号" tvg-name="158号" tvg-logo="https://tv-res.pages.dev/logo/158号.png" group-title="其它",158号[1024*576]
+http://192.168.8.1:23234/rtp/239.255.30.158:8231
+#EXTINF:-1 tvg-id="202号" tvg-name="202号" tvg-logo="https://tv-res.pages.dev/logo/202号.png" group-title="其它",202号[1024*576]
+http://192.168.8.1:23234/rtp/239.255.30.202:8231
+#EXTINF:-1 tvg-id="203号" tvg-name="203号" tvg-logo="https://tv-res.pages.dev/logo/203号.png" group-title="其它",203号[1024*576]
+http://192.168.8.1:23234/rtp/239.255.30.203:8231
+#EXTINF:-1 tvg-id="204号" tvg-name="204号" tvg-logo="https://tv-res.pages.dev/logo/204号.png" group-title="其它",204号[1024*576]
+http://192.168.8.1:23234/rtp/239.255.30.204:8231
+#EXTINF:-1 tvg-id="205号" tvg-name="205号" tvg-logo="https://tv-res.pages.dev/logo/205号.png" group-title="其它",205号[1024*576]
+http://192.168.8.1:23234/rtp/239.255.30.205:8231
+#EXTINF:-1 tvg-id="阿克塞综合" tvg-name="阿克塞综合" tvg-logo="https://tv-res.pages.dev/logo/阿克塞综合.png" group-title="其它",阿克塞综合
+http://192.168.8.1:23234/rtp/239.255.30.161:8231
+#EXTINF:-1 tvg-id="爱大剧" tvg-name="爱大剧" tvg-logo="https://tv-res.pages.dev/logo/爱大剧.png" group-title="其它",爱大剧
+http://192.168.8.1:23234/rtp/239.255.30.188:8231
+#EXTINF:-1 tvg-id="爱电影" tvg-name="爱电影" tvg-logo="https://tv-res.pages.dev/logo/爱电影.png" group-title="其它",爱电影
+http://192.168.8.1:23234/rtp/239.255.30.187:8231
+#EXTINF:-1 tvg-id="爱体育" tvg-name="爱体育" tvg-logo="https://tv-res.pages.dev/logo/爱体育.png" group-title="其它",爱体育
+http://192.168.8.1:23234/rtp/239.255.30.115:8231
+#EXTINF:-1 tvg-id="爱体育" tvg-name="爱体育" tvg-logo="https://tv-res.pages.dev/logo/爱体育.png" group-title="其它",爱体育
+http://192.168.8.1:23234/rtp/239.255.30.186:8231
+#EXTINF:-1 tvg-id="爱综艺" tvg-name="爱综艺" tvg-logo="https://tv-res.pages.dev/logo/爱综艺.png" group-title="其它",爱综艺
+http://192.168.8.1:23234/rtp/239.255.30.185:8231
+#EXTINF:-1 tvg-id="百变课堂" tvg-name="百变课堂" tvg-logo="https://tv-res.pages.dev/logo/百变课堂.png" group-title="其它",百变课堂
+http://192.168.8.1:23234/rtp/239.255.30.160:8231
+#EXTINF:-1 tvg-id="宝宝动画" tvg-name="宝宝动画" tvg-logo="https://tv-res.pages.dev/logo/宝宝动画.png" group-title="其它",宝宝动画
+http://192.168.8.1:23234/rtp/239.255.30.151:8231
+#EXTINF:-1 tvg-id="茶" tvg-name="茶" tvg-logo="https://tv-res.pages.dev/logo/茶.png" group-title="其它",茶
+http://192.168.8.1:23234/rtp/239.255.29.44:8231
+#EXTINF:-1 tvg-id="成县综合" tvg-name="成县综合" tvg-logo="https://tv-res.pages.dev/logo/成县综合.png" group-title="其它",成县综合
+http://192.168.8.1:23234/rtp/239.255.30.221:8231
+#EXTINF:-1 tvg-id="崇信综合" tvg-name="崇信综合" tvg-logo="https://tv-res.pages.dev/logo/崇信综合.png" group-title="其它",崇信综合
+http://192.168.8.1:23234/rtp/239.255.30.210:8230
+#EXTINF:-1 tvg-id="宕昌综合" tvg-name="宕昌综合" tvg-logo="https://tv-res.pages.dev/logo/宕昌综合.png" group-title="其它",宕昌综合
+http://192.168.8.1:23234/rtp/239.255.29.10:8231
+#EXTINF:-1 tvg-id="地理" tvg-name="地理" tvg-logo="https://tv-res.pages.dev/logo/地理.png" group-title="其它",地理
+http://192.168.8.1:23234/rtp/239.255.30.53:8231
+#EXTINF:-1 tvg-id="电竞天堂" tvg-name="电竞天堂" tvg-logo="https://tv-res.pages.dev/logo/电竞天堂.png" group-title="其它",电竞天堂
+http://192.168.8.1:23234/rtp/239.255.30.128:8231
+#EXTINF:-1 tvg-id="敦煌综合" tvg-name="敦煌综合" tvg-logo="https://tv-res.pages.dev/logo/敦煌综合.png" group-title="其它",敦煌综合
+http://192.168.8.1:23234/rtp/239.255.30.141:8231
+#EXTINF:-1 tvg-id="多彩文体4K" tvg-name="多彩文体4K" tvg-logo="https://tv-res.pages.dev/logo/多彩文体4K.png" group-title="其它",多彩文体4K
+http://192.168.8.1:23234/rtp/239.255.29.7:8231
+#EXTINF:-1 tvg-id="测试4K" tvg-name="测试4K" tvg-logo="https://tv-res.pages.dev/logo/测试4K.png" group-title="其它",测试4K
+http://192.168.8.1:23234/rtp/239.255.30.76:8231
+#EXTINF:-1 tvg-id="谍战剧场" tvg-name="谍战剧场" tvg-logo="https://tv-res.pages.dev/logo/谍战剧场.png" group-title="其它",谍战剧场
+http://192.168.8.1:23234/rtp/239.255.30.166:8231
+#EXTINF:-1 tvg-id="东方购物上星" tvg-name="东方购物上星" tvg-logo="https://tv-res.pages.dev/logo/东方购物上星.png" group-title="其它",东方购物上星
+http://192.168.8.1:23234/rtp/239.255.29.42:8231
+#EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://tv-res.pages.dev/logo/动漫秀场.png" group-title="其它",动漫秀场
+http://192.168.8.1:23234/rtp/239.255.29.16:8231
+#EXTINF:-1 tvg-id="都市" tvg-name="都市" tvg-logo="https://tv-res.pages.dev/logo/都市.png" group-title="其它",都市
+http://192.168.8.1:23234/rtp/239.255.29.22:8231
+#EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://tv-res.pages.dev/logo/都市剧场.png" group-title="其它",都市剧场
+http://192.168.8.1:23234/rtp/239.255.29.41:8231
+#EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://tv-res.pages.dev/logo/都市剧场.png" group-title="其它",都市剧场
+http://192.168.8.1:23234/rtp/239.255.30.49:8231
+#EXTINF:-1 tvg-id="多彩文体" tvg-name="多彩文体" tvg-logo="https://tv-res.pages.dev/logo/多彩文体.png" group-title="其它",多彩文体
+http://192.168.8.1:23234/rtp/239.255.29.19:8231
+#EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="https://tv-res.pages.dev/logo/法治天地.png" group-title="其它",法治天地
+http://192.168.8.1:23234/rtp/239.255.29.24:8231
+#EXTINF:-1 tvg-id="甘州综合" tvg-name="甘州综合" tvg-logo="https://tv-res.pages.dev/logo/甘州综合.png" group-title="其它",甘州综合
+http://192.168.8.1:23234/rtp/239.255.29.33:8231
+#EXTINF:-1 tvg-id="皋兰综合" tvg-name="皋兰综合" tvg-logo="https://tv-res.pages.dev/logo/皋兰综合.png" group-title="其它",皋兰综合
+http://192.168.8.1:23234/rtp/239.255.30.236:8231
+#EXTINF:-1 tvg-id="高台综合" tvg-name="高台综合" tvg-logo="https://tv-res.pages.dev/logo/高台综合.png" group-title="其它",高台综合
+http://192.168.8.1:23234/rtp/239.255.30.235:8231
+#EXTINF:-1 tvg-id="公共应急" tvg-name="公共应急" tvg-logo="https://tv-res.pages.dev/logo/公共应急.png" group-title="其它",公共应急
+http://192.168.8.1:23234/rtp/239.255.30.251:8231
+#EXTINF:-1 tvg-id="古浪综合" tvg-name="古浪综合" tvg-logo="https://tv-res.pages.dev/logo/古浪综合.png" group-title="其它",古浪综合
+http://192.168.8.1:23234/rtp/239.255.30.82:8231
+#EXTINF:-1 tvg-id="瓜州综合" tvg-name="瓜州综合" tvg-logo="https://tv-res.pages.dev/logo/瓜州综合.png" group-title="其它",瓜州综合
+http://192.168.8.1:23234/rtp/239.255.30.195:8231
+#EXTINF:-1 tvg-id="国学" tvg-name="国学" tvg-logo="https://tv-res.pages.dev/logo/国学.png" group-title="其它",国学
+http://192.168.8.1:23234/rtp/239.255.30.245:8231
+#EXTINF:-1 tvg-id="合水综合" tvg-name="合水综合" tvg-logo="https://tv-res.pages.dev/logo/合水综合.png" group-title="其它",合水综合
+http://192.168.8.1:23234/rtp/239.255.30.109:8231
+#EXTINF:-1 tvg-id="红古综合" tvg-name="红古综合" tvg-logo="https://tv-res.pages.dev/logo/红古综合.png" group-title="其它",红古综合
+http://192.168.8.1:23234/rtp/239.255.30.239:8230
+#EXTINF:-1 tvg-id="华亭综合" tvg-name="华亭综合" tvg-logo="https://tv-res.pages.dev/logo/华亭综合.png" group-title="其它",华亭综合
+http://192.168.8.1:23234/rtp/239.255.30.211:8230
+#EXTINF:-1 tvg-id="华语影院" tvg-name="华语影院" tvg-logo="https://tv-res.pages.dev/logo/华语影院.png" group-title="其它",华语影院
+http://192.168.8.1:23234/rtp/239.255.30.193:8231
+#EXTINF:-1 tvg-id="环县综合" tvg-name="环县综合" tvg-logo="https://tv-res.pages.dev/logo/环县综合.png" group-title="其它",环县综合
+http://192.168.8.1:23234/rtp/239.255.30.191:8231
+#EXTINF:-1 tvg-id="徽县综合" tvg-name="徽县综合" tvg-logo="https://tv-res.pages.dev/logo/徽县综合.png" group-title="其它",徽县综合
+http://192.168.8.1:23234/rtp/239.255.30.232:8231
+#EXTINF:-1 tvg-id="会宁综合" tvg-name="会宁综合" tvg-logo="https://tv-res.pages.dev/logo/会宁综合.png" group-title="其它",会宁综合
+http://192.168.8.1:23234/rtp/239.255.30.72:8231
+#EXTINF:-1 tvg-id="嘉峪关综合" tvg-name="嘉峪关综合" tvg-logo="https://tv-res.pages.dev/logo/嘉峪关综合.png" group-title="其它",嘉峪关综合
+http://192.168.8.1:23234/rtp/239.255.29.36:8230
+#EXTINF:-1 tvg-id="健康养生" tvg-name="健康养生" tvg-logo="https://tv-res.pages.dev/logo/健康养生.png" group-title="其它",健康养生
+http://192.168.8.1:23234/rtp/239.255.30.197:8231
+#EXTINF:-1 tvg-id="鉴赏" tvg-name="鉴赏" tvg-logo="https://tv-res.pages.dev/logo/鉴赏.png" group-title="其它",鉴赏
+http://192.168.8.1:23234/rtp/239.255.30.247:8231
+#EXTINF:-1 tvg-id="解密" tvg-name="解密" tvg-logo="https://tv-res.pages.dev/logo/解密.png" group-title="其它",解密
+http://192.168.8.1:23234/rtp/239.255.30.243:8231
+#EXTINF:-1 tvg-id="金昌综合" tvg-name="金昌综合" tvg-logo="https://tv-res.pages.dev/logo/金昌综合.png" group-title="其它",金昌综合
+http://192.168.8.1:23234/rtp/239.255.30.119:8231
+#EXTINF:-1 tvg-id="金川综合" tvg-name="金川综合" tvg-logo="https://tv-res.pages.dev/logo/金川综合.png" group-title="其它",金川综合
+http://192.168.8.1:23234/rtp/239.255.30.92:8231
+#EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="https://tv-res.pages.dev/logo/金色学堂.png" group-title="其它",金色学堂
+http://192.168.8.1:23234/rtp/239.255.29.23:8231
+#EXTINF:-1 tvg-id="金塔综合" tvg-name="金塔综合" tvg-logo="https://tv-res.pages.dev/logo/金塔综合.png" group-title="其它",金塔综合
+http://192.168.8.1:23234/rtp/239.255.30.224:8231
+#EXTINF:-1 tvg-id="泾川综合" tvg-name="泾川综合" tvg-logo="https://tv-res.pages.dev/logo/泾川综合.png" group-title="其它",泾川综合
+http://192.168.8.1:23234/rtp/239.255.30.208:8230
+#EXTINF:-1 tvg-id="景泰综合" tvg-name="景泰综合" tvg-logo="https://tv-res.pages.dev/logo/景泰综合.png" group-title="其它",景泰综合
+http://192.168.8.1:23234/rtp/239.255.30.97:8231
+#EXTINF:-1 tvg-id="靖远综合" tvg-name="靖远综合" tvg-logo="https://tv-res.pages.dev/logo/靖远综合.png" group-title="其它",靖远综合
+http://192.168.8.1:23234/rtp/239.255.30.78:8231
+#EXTINF:-1 tvg-id="静宁综合" tvg-name="静宁综合" tvg-logo="https://tv-res.pages.dev/logo/静宁综合.png" group-title="其它",静宁综合
+http://192.168.8.1:23234/rtp/239.255.30.213:8231
+#EXTINF:-1 tvg-id="酒钢" tvg-name="酒钢" tvg-logo="https://tv-res.pages.dev/logo/酒钢.png" group-title="其它",酒钢
+http://192.168.8.1:23234/rtp/239.255.30.94:8231
+#EXTINF:-1 tvg-id="酒泉综合" tvg-name="酒泉综合" tvg-logo="https://tv-res.pages.dev/logo/酒泉综合.png" group-title="其它",酒泉综合
+http://192.168.8.1:23234/rtp/239.255.30.142:8230
+#EXTINF:-1 tvg-id="军事" tvg-name="军事" tvg-logo="https://tv-res.pages.dev/logo/军事.png" group-title="其它",军事
+http://192.168.8.1:23234/rtp/239.255.30.244:8231
+#EXTINF:-1 tvg-id="卡酷卡通" tvg-name="卡酷卡通" tvg-logo="https://tv-res.pages.dev/logo/卡酷卡通.png" group-title="其它",卡酷卡通
+http://192.168.8.1:23234/rtp/239.255.30.39:8231
+#EXTINF:-1 tvg-id="看天下精选" tvg-name="看天下精选" tvg-logo="https://tv-res.pages.dev/logo/看天下精选.png" group-title="其它",看天下精选
+http://192.168.8.1:23234/rtp/239.255.30.217:8231
+#EXTINF:-1 tvg-id="崆峒综合" tvg-name="崆峒综合" tvg-logo="https://tv-res.pages.dev/logo/崆峒综合.png" group-title="其它",崆峒综合
+http://192.168.8.1:23234/rtp/239.255.30.207:8231
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://tv-res.pages.dev/logo/快乐垂钓.png" group-title="其它",快乐垂钓
+http://192.168.8.1:23234/rtp/239.255.29.26:8231
+#EXTINF:-1 tvg-id="矿区综合" tvg-name="矿区综合" tvg-logo="https://tv-res.pages.dev/logo/矿区综合.png" group-title="其它",矿区综合
+http://192.168.8.1:23234/rtp/239.255.30.58:8231
+#EXTINF:-1 tvg-id="兰州文旅" tvg-name="兰州文旅" tvg-logo="https://tv-res.pages.dev/logo/兰州文旅.png" group-title="其它",兰州文旅
+http://192.168.8.1:23234/rtp/239.255.30.108:8231
+#EXTINF:-1 tvg-id="兰州新闻" tvg-name="兰州新闻" tvg-logo="https://tv-res.pages.dev/logo/兰州新闻.png" group-title="其它",兰州新闻
+http://192.168.8.1:23234/rtp/239.255.30.107:8231
+#EXTINF:-1 tvg-id="乐游" tvg-name="乐游" tvg-logo="https://tv-res.pages.dev/logo/乐游.png" group-title="其它",乐游
+http://192.168.8.1:23234/rtp/239.255.29.17:8231
+#EXTINF:-1 tvg-id="礼县综合" tvg-name="礼县综合" tvg-logo="https://tv-res.pages.dev/logo/礼县综合.png" group-title="其它",礼县综合
+http://192.168.8.1:23234/rtp/239.255.30.225:8231
+#EXTINF:-1 tvg-id="凉州" tvg-name="凉州" tvg-logo="https://tv-res.pages.dev/logo/凉州.png" group-title="其它",凉州
+http://192.168.8.1:23234/rtp/239.255.30.105:8231
+#EXTINF:-1 tvg-id="临夏经济" tvg-name="临夏经济" tvg-logo="https://tv-res.pages.dev/logo/临夏经济.png" group-title="其它",临夏经济
+http://192.168.8.1:23234/rtp/239.255.30.106:8231
+#EXTINF:-1 tvg-id="临泽综合" tvg-name="临泽综合" tvg-logo="https://tv-res.pages.dev/logo/临泽综合.png" group-title="其它",临泽综合
+http://192.168.8.1:23234/rtp/239.255.29.40:8231
+#EXTINF:-1 tvg-id="灵台综合" tvg-name="灵台综合" tvg-logo="https://tv-res.pages.dev/logo/灵台综合.png" group-title="其它",灵台综合
+http://192.168.8.1:23234/rtp/239.255.30.209:8231
+#EXTINF:-1 tvg-id="陇尚生活" tvg-name="陇尚生活" tvg-logo="https://tv-res.pages.dev/logo/陇尚生活.png" group-title="其它",陇尚生活
+http://192.168.8.1:23234/rtp/239.255.30.73:8231
+#EXTINF:-1 tvg-id="民乐综合" tvg-name="民乐综合" tvg-logo="https://tv-res.pages.dev/logo/民乐综合.png" group-title="其它",民乐综合
+http://192.168.8.1:23234/rtp/239.255.30.228:8231
+#EXTINF:-1 tvg-id="民勤综合" tvg-name="民勤综合" tvg-logo="https://tv-res.pages.dev/logo/民勤综合.png" group-title="其它",民勤综合
+http://192.168.8.1:23234/rtp/239.255.30.52:8231
+#EXTINF:-1 tvg-id="墨宝" tvg-name="墨宝" tvg-logo="https://tv-res.pages.dev/logo/墨宝.png" group-title="其它",墨宝
+http://192.168.8.1:23234/rtp/239.255.30.248:8231
+#EXTINF:-1 tvg-id="宁县综合" tvg-name="宁县综合" tvg-logo="https://tv-res.pages.dev/logo/宁县综合.png" group-title="其它",宁县综合
+http://192.168.8.1:23234/rtp/239.255.30.220:8231
+#EXTINF:-1 tvg-id="平川综合" tvg-name="平川综合" tvg-logo="https://tv-res.pages.dev/logo/平川综合.png" group-title="其它",平川综合
+http://192.168.8.1:23234/rtp/239.255.30.81:8231
+#EXTINF:-1 tvg-id="平凉综合" tvg-name="平凉综合" tvg-logo="https://tv-res.pages.dev/logo/平凉综合.png" group-title="其它",平凉综合
+http://192.168.8.1:23234/rtp/239.255.30.162:8231
+#EXTINF:-1 tvg-id="青春动漫" tvg-name="青春动漫" tvg-logo="https://tv-res.pages.dev/logo/青春动漫.png" group-title="其它",青春动漫
+http://192.168.8.1:23234/rtp/239.255.30.150:8231
+#EXTINF:-1 tvg-id="青海油田" tvg-name="青海油田" tvg-logo="https://tv-res.pages.dev/logo/青海油田.png" group-title="其它",青海油田
+http://192.168.8.1:23234/rtp/239.255.30.227:8231
+#EXTINF:-1 tvg-id="庆阳综合" tvg-name="庆阳综合" tvg-logo="https://tv-res.pages.dev/logo/庆阳综合.png" group-title="其它",庆阳综合
+http://192.168.8.1:23234/rtp/239.255.30.165:8231
+#EXTINF:-1 tvg-id="全球大片" tvg-name="全球大片" tvg-logo="https://tv-res.pages.dev/logo/全球大片.png" group-title="其它",全球大片
+http://192.168.8.1:23234/rtp/239.255.30.196:8231
+#EXTINF:-1 tvg-id="热门剧场" tvg-name="热门剧场" tvg-logo="https://tv-res.pages.dev/logo/热门剧场.png" group-title="其它",热门剧场
+http://192.168.8.1:23234/rtp/239.255.30.100:8231
+#EXTINF:-1 tvg-id="热门综艺" tvg-name="热门综艺" tvg-logo="https://tv-res.pages.dev/logo/热门综艺.png" group-title="其它",热门综艺
+http://192.168.8.1:23234/rtp/239.255.30.116:8231
+#EXTINF:-1 tvg-id="山丹综合" tvg-name="山丹综合" tvg-logo="https://tv-res.pages.dev/logo/山丹综合.png" group-title="其它",山丹综合
+http://192.168.8.1:23234/rtp/239.255.30.229:8231
+#EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="https://tv-res.pages.dev/logo/生活时尚.png" group-title="其它",生活时尚
+http://192.168.8.1:23234/rtp/239.255.29.18:8231
+#EXTINF:-1 tvg-id="肃北综合" tvg-name="肃北综合" tvg-logo="https://tv-res.pages.dev/logo/肃北综合.png" group-title="其它",肃北综合
+http://192.168.8.1:23234/rtp/239.255.30.222:8231
+#EXTINF:-1 tvg-id="肃州综合" tvg-name="肃州综合" tvg-logo="https://tv-res.pages.dev/logo/肃州综合.png" group-title="其它",肃州综合
+http://192.168.8.1:23234/rtp/239.255.30.226:8231
+#EXTINF:-1 tvg-id="天祝综合" tvg-name="天祝综合" tvg-logo="https://tv-res.pages.dev/logo/天祝综合.png" group-title="其它",天祝综合
+http://192.168.8.1:23234/rtp/239.255.30.223:8231
+#EXTINF:-1 tvg-id="文化影视" tvg-name="文化影视" tvg-logo="https://tv-res.pages.dev/logo/文化影视.png" group-title="其它",文化影视
+http://192.168.8.1:23234/rtp/239.255.30.250:8231
+#EXTINF:-1 tvg-id="文旅" tvg-name="文旅" tvg-logo="https://tv-res.pages.dev/logo/文旅.png" group-title="其它",文旅
+http://192.168.8.1:23234/rtp/239.255.30.140:8231
+#EXTINF:-1 tvg-id="文县综合" tvg-name="文县综合" tvg-logo="https://tv-res.pages.dev/logo/文县综合.png" group-title="其它",文县综合
+http://192.168.8.1:23234/rtp/239.255.30.237:8231
+#EXTINF:-1 tvg-id="武威综合" tvg-name="武威综合" tvg-logo="https://tv-res.pages.dev/logo/武威综合.png" group-title="其它",武威综合
+http://192.168.8.1:23234/rtp/239.255.30.103:8231
+#EXTINF:-1 tvg-id="西峰综合" tvg-name="西峰综合" tvg-logo="https://tv-res.pages.dev/logo/西峰综合.png" group-title="其它",西峰综合
+http://192.168.8.1:23234/rtp/239.255.30.215:8231
+#EXTINF:-1 tvg-id="西和综合" tvg-name="西和综合" tvg-logo="https://tv-res.pages.dev/logo/西和综合.png" group-title="其它",西和综合
+http://192.168.8.1:23234/rtp/239.255.30.234:8231
+#EXTINF:-1 tvg-id="戏曲精选" tvg-name="戏曲精选" tvg-logo="https://tv-res.pages.dev/logo/戏曲精选.png" group-title="其它",戏曲精选
+http://192.168.8.1:23234/rtp/239.255.30.118:8231
+#EXTINF:-1 tvg-id="星光影院" tvg-name="星光影院" tvg-logo="https://tv-res.pages.dev/logo/星光影院.png" group-title="其它",星光影院
+http://192.168.8.1:23234/rtp/239.255.30.194:8231
+#EXTINF:-1 tvg-id="绚丽甘肃资讯" tvg-name="绚丽甘肃资讯" tvg-logo="https://tv-res.pages.dev/logo/绚丽甘肃资讯.png" group-title="其它",绚丽甘肃资讯
+http://192.168.8.1:23234/rtp/239.255.30.127:8231
+#EXTINF:-1 tvg-id="永昌综合" tvg-name="永昌综合" tvg-logo="https://tv-res.pages.dev/logo/永昌综合.png" group-title="其它",永昌综合
+http://192.168.8.1:23234/rtp/239.255.29.34:8231
+#EXTINF:-1 tvg-id="永登综合" tvg-name="永登综合" tvg-logo="https://tv-res.pages.dev/logo/永登综合.png" group-title="其它",永登综合
+http://192.168.8.1:23234/rtp/239.255.30.93:8231
+#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://tv-res.pages.dev/logo/游戏风云.png" group-title="其它",游戏风云
+http://192.168.8.1:23234/rtp/239.255.29.20:8231
+#EXTINF:-1 tvg-id="榆中综合" tvg-name="榆中综合" tvg-logo="https://tv-res.pages.dev/logo/榆中综合.png" group-title="其它",榆中综合
+http://192.168.8.1:23234/rtp/239.255.30.175:8231
+#EXTINF:-1 tvg-id="羽毛球精品赛事" tvg-name="羽毛球精品赛事" tvg-logo="https://tv-res.pages.dev/logo/羽毛球精品赛事.png" group-title="其它",羽毛球精品赛事
+http://192.168.8.1:23234/rtp/239.255.29.31:8231
+#EXTINF:-1 tvg-id="玉门综合" tvg-name="玉门综合" tvg-logo="https://tv-res.pages.dev/logo/玉门综合.png" group-title="其它",玉门综合
+http://192.168.8.1:23234/rtp/239.255.30.192:8230
+#EXTINF:-1 tvg-id="张掖农村" tvg-name="张掖农村" tvg-logo="https://tv-res.pages.dev/logo/张掖农村.png" group-title="其它",张掖农村
+http://192.168.8.1:23234/rtp/239.255.30.190:8231
+#EXTINF:-1 tvg-id="张掖新闻" tvg-name="张掖新闻" tvg-logo="https://tv-res.pages.dev/logo/张掖新闻.png" group-title="其它",张掖新闻
+http://192.168.8.1:23234/rtp/239.255.30.189:8231
+#EXTINF:-1 tvg-id="镇原综合" tvg-name="镇原综合" tvg-logo="https://tv-res.pages.dev/logo/镇原综合.png" group-title="其它",镇原综合
+http://192.168.8.1:23234/rtp/239.255.30.218:8231
+#EXTINF:-1 tvg-id="正宁综合" tvg-name="正宁综合" tvg-logo="https://tv-res.pages.dev/logo/正宁综合.png" group-title="其它",正宁综合
+http://192.168.8.1:23234/rtp/239.255.30.219:8231
+#EXTINF:-1 tvg-id="证券服务" tvg-name="证券服务" tvg-logo="https://tv-res.pages.dev/logo/证券服务.png" group-title="其它",证券服务
+http://192.168.8.1:23234/rtp/239.255.29.6:8231
+#EXTINF:-1 tvg-id="庄浪综合" tvg-name="庄浪综合" tvg-logo="https://tv-res.pages.dev/logo/庄浪综合.png" group-title="其它",庄浪综合
+http://192.168.8.1:23234/rtp/239.255.30.212:8231
+#EXTINF:-1 tvg-id="BESTV" tvg-name="BESTV" tvg-logo="https://tv-res.pages.dev/logo/BESTV.png" group-title="其它",BESTV
+http://192.168.8.1:23234/rtp/239.255.30.167:8231
+#EXTINF:-1 tvg-id="BESTV" tvg-name="BESTV" tvg-logo="https://tv-res.pages.dev/logo/BESTV.png" group-title="其它",BESTV
+http://192.168.8.1:23234/rtp/239.255.30.168:8231
+#EXTINF:-1 tvg-id="BESTV" tvg-name="BESTV" tvg-logo="https://tv-res.pages.dev/logo/BESTV.png" group-title="其它",BESTV
+http://192.168.8.1:23234/rtp/239.255.30.198:8231
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://tv-res.pages.dev/logo/cctv4K.png" group-title="其它",CCTV4K
+http://192.168.8.1:23234/rtp/239.255.29.54:8231
+#EXTINF:-1 tvg-id="IPTV足球" tvg-name="IPTV足球" tvg-logo="https://tv-res.pages.dev/logo/IPTV足球.png" group-title="其它",IPTV足球
+http://192.168.8.1:23234/rtp/239.255.30.102:8231

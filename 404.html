@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>页面不存在 · IPTV Sources</title>
+        <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
+        <script>
+            try {
+                var theme = localStorage.getItem('theme');
+                if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+            } catch (e) {}
+        </script>
+        <link rel="stylesheet" href="/style.css" />
+        <style>
+            body {
+                align-items: center;
+                justify-content: center;
+                padding: 16px;
+            }
+
+            .panel {
+                width: 100%;
+                max-width: 480px;
+            }
+        </style>
+    </head>
+    <body>
+        <main class="panel">
+            <div class="content state">
+                <p class="state-code">404</p>
+                <h1>页面不存在</h1>
+                <p>你访问的页面不存在，可能已被移除或地址有误。</p>
+                <div class="state-actions">
+                    <a class="btn" href="/">返回首页</a>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>

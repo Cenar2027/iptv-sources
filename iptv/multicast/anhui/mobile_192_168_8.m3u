@@ -1,0 +1,11 @@
+#EXTM3U x-tvg-url="https://tv.whyun.com/epg/51zmt.xml"
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://tv-res.pages.dev/logo/cctv13.png" group-title="央视",CCTV13
+http://192.168.8.1:23234/rtp/239.253.7.5:1025
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://tv-res.pages.dev/logo/cctv14.png" group-title="央视",CCTV14
+http://192.168.8.1:23234/rtp/239.253.7.98:1025
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://tv-res.pages.dev/logo/安徽卫视.png" group-title="卫视",安徽卫视
+http://192.168.8.1:23234/rtp/239.253.7.2:1025
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://tv-res.pages.dev/logo/山东卫视.png" group-title="卫视",山东卫视
+http://192.168.8.1:23234/rtp/239.253.7.69:1025
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://tv-res.pages.dev/logo/浙江卫视.png" group-title="卫视",浙江卫视
+http://192.168.8.1:23234/rtp/239.253.7.80:1025

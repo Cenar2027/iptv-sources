@@ -1,0 +1,41 @@
+{
+  "sites": [],
+  "lives": [
+    {
+      "name": "合并源(酒店+zbds+clbug)",
+      "type": 0,
+      "url": "https://cenar2027.github.io/iptv-sources/live.m3u",
+      "epg": "https://cenar2027.github.io/iptv-sources/epg/pw-7/{date}/{name}.json"
+    },
+    {
+      "name": "国内频道",
+      "type": 0,
+      "url": "https://cenar2027.github.io/iptv-sources/txt/cn.txt",
+      "epg": "https://cenar2027.github.io/iptv-sources/epg/pw-7/{date}/{name}.json"
+    },
+    {
+      "name": "酒店源(多线路)",
+      "type": 0,
+      "url": "https://cenar2027.github.io/iptv-sources/txt/hotel_tvn.txt",
+      "epg": "https://cenar2027.github.io/iptv-sources/epg/pw-7/{date}/{name}.json"
+    },
+    {
+      "name": "全网频道(含海外)",
+      "type": 0,
+      "url": "https://cenar2027.github.io/iptv-sources/txt/all.txt",
+      "epg": "https://cenar2027.github.io/iptv-sources/epg/pw-7/{date}/{name}.json"
+    },
+    {
+      "name": "地方台/怀旧",
+      "type": 0,
+      "url": "https://cenar2027.github.io/iptv-sources/txt/zbds_ipv4.txt",
+      "epg": "https://cenar2027.github.io/iptv-sources/epg/pw-7/{date}/{name}.json"
+    },
+    {
+      "name": "clbug国内源",
+      "type": 0,
+      "url": "https://cenar2027.github.io/iptv-sources/txt/clbug_ipv4.txt",
+      "epg": "https://cenar2027.github.io/iptv-sources/epg/pw-7/{date}/{name}.json"
+    }
+  ]
+}

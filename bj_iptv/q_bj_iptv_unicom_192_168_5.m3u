@@ -1,0 +1,271 @@
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz"
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://tv-res.pages.dev/logo/北京卫视.png" group-title="未分类",BRTV北京卫视[超清HDR]
+http://192.168.5.1:23234/rtp/239.3.1.118:8001
+#EXTINF:-1 tvg-name="BTV新闻" tvg-logo="https://tv-res.pages.dev/logo/BTV新闻.png" group-title="未分类",BRTV新闻[高清]
+http://192.168.5.1:23234/rtp/239.3.1.159:8000
+#EXTINF:-1 tvg-name="BTV影视" tvg-logo="https://tv-res.pages.dev/logo/BTV影视.png" group-title="未分类",BRTV影视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.158:8000
+#EXTINF:-1 tvg-name="BTV文艺" tvg-logo="https://tv-res.pages.dev/logo/BTV文艺.png" group-title="未分类",BRTV文艺[高清]
+http://192.168.5.1:23234/rtp/239.3.1.242:8000
+#EXTINF:-1 tvg-name="BTV财经" tvg-logo="https://tv-res.pages.dev/logo/BTV财经.png" group-title="未分类",BRTV财经[高清]
+http://192.168.5.1:23234/rtp/239.3.1.116:8000
+#EXTINF:-1 tvg-name="BTV生活" tvg-logo="https://tv-res.pages.dev/logo/BTV生活.png" group-title="未分类",BRTV生活[高清]
+http://192.168.5.1:23234/rtp/239.3.1.117:8000
+#EXTINF:-1 tvg-name="BTV科教" tvg-logo="https://tv-res.pages.dev/logo/BTV科教.png" group-title="未分类",BRTV纪实科教[高清]
+http://192.168.5.1:23234/rtp/239.3.1.115:8000
+#EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://tv-res.pages.dev/logo/卡酷动画.png" group-title="未分类",BRTV卡酷少儿[高清]
+http://192.168.5.1:23234/rtp/239.3.1.189:8000
+#EXTINF:-1 tvg-name="BTV体育" tvg-logo="https://tv-res.pages.dev/logo/BTV体育.png" group-title="未分类",BRTV体育休闲[高清]
+http://192.168.5.1:23234/rtp/239.3.1.243:8000
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",BRTV国际频道[超清]
+http://192.168.5.1:23234/rtp/239.3.1.235:8000
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://tv-res.pages.dev/logo/cctv1.png" group-title="未分类",CCTV-1 综合[高清]
+http://192.168.5.1:23234/rtp/239.3.1.129:8008
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://tv-res.pages.dev/logo/cctv2.png" group-title="未分类",CCTV-2 财经[高清]
+http://192.168.5.1:23234/rtp/239.3.1.60:8084
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://tv-res.pages.dev/logo/cctv3.png" group-title="未分类",CCTV-3 综艺[高清]
+http://192.168.5.1:23234/rtp/239.3.1.172:8001
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://tv-res.pages.dev/logo/cctv4.png" group-title="未分类",CCTV-4 中文国际[高清]
+http://192.168.5.1:23234/rtp/239.3.1.105:8092
+#EXTINF:-1 tvg-name="CCTV4EUO" tvg-logo="https://tv-res.pages.dev/logo/cctv4EUO.png" group-title="未分类",CCTV-4 中文国际 欧洲[高清]
+http://192.168.5.1:23234/rtp/239.3.1.213:4220
+#EXTINF:-1 tvg-name="CCTV4AME" tvg-logo="https://tv-res.pages.dev/logo/cctv4AME.png" group-title="未分类",CCTV-4 中文国际 美洲[高清]
+http://192.168.5.1:23234/rtp/239.3.1.214:4220
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://tv-res.pages.dev/logo/cctv5.png" group-title="未分类",CCTV-5 体育[高清]
+http://192.168.5.1:23234/rtp/239.3.1.173:8001
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://tv-res.pages.dev/logo/cctv5+.png" group-title="未分类",CCTV-5+ 体育赛事[高清]
+http://192.168.5.1:23234/rtp/239.3.1.130:8004
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://tv-res.pages.dev/logo/cctv6.png" group-title="未分类",CCTV-6 电影[高清]
+http://192.168.5.1:23234/rtp/239.3.1.174:8001
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://tv-res.pages.dev/logo/cctv7.png" group-title="未分类",CCTV-7 国防军事[高清]
+http://192.168.5.1:23234/rtp/239.3.1.61:8104
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://tv-res.pages.dev/logo/cctv8.png" group-title="未分类",CCTV-8 电视剧[高清]
+http://192.168.5.1:23234/rtp/239.3.1.175:8001
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://tv-res.pages.dev/logo/cctv9.png" group-title="未分类",CCTV-9 纪录[高清]
+http://192.168.5.1:23234/rtp/239.3.1.62:8112
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://tv-res.pages.dev/logo/cctv10.png" group-title="未分类",CCTV-10 科教[高清]
+http://192.168.5.1:23234/rtp/239.3.1.63:8116
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://tv-res.pages.dev/logo/cctv11.png" group-title="未分类",CCTV-11 戏曲[高清]
+http://192.168.5.1:23234/rtp/239.3.1.152:8120
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://tv-res.pages.dev/logo/cctv12.png" group-title="未分类",CCTV-12 社会与法[高清]
+http://192.168.5.1:23234/rtp/239.3.1.64:8124
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://tv-res.pages.dev/logo/cctv13.png" group-title="未分类",CCTV-13 新闻[高清]
+http://192.168.5.1:23234/rtp/239.3.1.124:8128
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://tv-res.pages.dev/logo/cctv14.png" group-title="未分类",CCTV-14 少儿[高清]
+http://192.168.5.1:23234/rtp/239.3.1.65:8132
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://tv-res.pages.dev/logo/cctv15.png" group-title="未分类",CCTV-15 音乐[高清]
+http://192.168.5.1:23234/rtp/239.3.1.153:8136
+#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://tv-res.pages.dev/logo/cctv16.png" group-title="未分类",CCTV-16 奥林匹克[超清HDR]
+http://192.168.5.1:23234/rtp/239.3.1.206:8001
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://tv-res.pages.dev/logo/cctv17.png" group-title="未分类",CCTV-17 农业农村[高清]
+http://192.168.5.1:23234/rtp/239.3.1.151:8144
+#EXTINF:-1 tvg-name="CCTV4K" tvg-logo="https://tv-res.pages.dev/logo/cctv4K.png" group-title="未分类",CCTV-4K 超高清[超清HDR]
+http://192.168.5.1:23234/rtp/239.3.1.245:2000
+#EXTINF:-1 tvg-name="求索记录" tvg-logo="https://tv-res.pages.dev/logo/求索记录.png" group-title="未分类",求索记录4K[超清HDR]
+http://192.168.5.1:23234/rtp/239.3.1.107:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",4K超清[超清HDR]
+http://192.168.5.1:23234/rtp/239.3.1.249:8001
+#EXTINF:-1 tvg-name="爱上4K" tvg-logo="https://tv-res.pages.dev/logo/爱上4K.png" group-title="未分类",爱上4K[超清]
+http://192.168.5.1:23234/rtp/239.3.1.236:2000
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",淘电影[高清]
+http://192.168.5.1:23234/rtp/239.3.1.250:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",重温经典[高清]
+http://192.168.5.1:23234/rtp/239.3.1.25:8001
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://tv-res.pages.dev/logo/CHC动作电影.png" group-title="未分类",CHC动作电影[高清]
+http://192.168.5.1:23234/rtp/239.3.1.106:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",星影[高清]
+http://192.168.5.1:23234/rtp/239.3.1.94:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",动作影院[高清]
+http://192.168.5.1:23234/rtp/239.3.1.92:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",光影[高清]
+http://192.168.5.1:23234/rtp/239.3.1.84:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",喜剧影院[高清]
+http://192.168.5.1:23234/rtp/239.3.1.91:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",家庭影院[高清]
+http://192.168.5.1:23234/rtp/239.3.1.93:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",精选[高清]
+http://192.168.5.1:23234/rtp/239.3.1.74:4120
+#EXTINF:-1 tvg-name="IPTV经典电影" tvg-logo="https://tv-res.pages.dev/logo/IPTV经典电影.png" group-title="未分类",经典电影[高清]
+http://192.168.5.1:23234/rtp/239.3.1.195:9024
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://tv-res.pages.dev/logo/金鹰纪实.png" group-title="未分类",金鹰纪实[高清]
+http://192.168.5.1:23234/rtp/239.3.1.58:8156
+#EXTINF:-1 tvg-name="环球旅游" tvg-logo="https://tv-res.pages.dev/logo/环球旅游.png" group-title="未分类",环球旅游[高清]
+http://192.168.5.1:23234/rtp/239.3.1.109:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",地理[高清]
+http://192.168.5.1:23234/rtp/239.3.1.71:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",淘剧场[高清]
+http://192.168.5.1:23234/rtp/239.3.1.95:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",淘娱乐[高清]
+http://192.168.5.1:23234/rtp/239.3.1.100:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",淘Baby[高清]
+http://192.168.5.1:23234/rtp/239.3.1.238:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",萌宠TV[高清]
+http://192.168.5.1:23234/rtp/239.3.1.102:8001
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://tv-res.pages.dev/logo/湖南卫视.png" group-title="未分类",湖南卫视[超清HDR]
+http://192.168.5.1:23234/rtp/239.3.1.112:3002
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://tv-res.pages.dev/logo/东方卫视.png" group-title="未分类",东方卫视[超清HDR]
+http://192.168.5.1:23234/rtp/239.3.1.119:3006
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://tv-res.pages.dev/logo/浙江卫视.png" group-title="未分类",浙江卫视[超清HDR]
+http://192.168.5.1:23234/rtp/239.3.1.114:3004
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://tv-res.pages.dev/logo/江苏卫视.png" group-title="未分类",江苏卫视[超清HDR]
+http://192.168.5.1:23234/rtp/239.3.1.113:3003
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://tv-res.pages.dev/logo/深圳卫视.png" group-title="未分类",深圳卫视[超清HDR]
+http://192.168.5.1:23234/rtp/239.3.1.28:2000
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://tv-res.pages.dev/logo/广东卫视.png" group-title="未分类",广东卫视[超清HDR]
+http://192.168.5.1:23234/rtp/239.3.1.27:2000
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://tv-res.pages.dev/logo/山东卫视.png" group-title="未分类",山东卫视[超清HDR]
+http://192.168.5.1:23234/rtp/239.3.1.144:3005
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://tv-res.pages.dev/logo/四川卫视.png" group-title="未分类",四川卫视[超清HDR]
+http://192.168.5.1:23234/rtp/239.3.1.131:3001
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://tv-res.pages.dev/logo/安徽卫视.png" group-title="未分类",安徽卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.211:8064
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://tv-res.pages.dev/logo/天津卫视.png" group-title="未分类",天津卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.141:1234
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://tv-res.pages.dev/logo/重庆卫视.png" group-title="未分类",重庆卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.122:8160
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://tv-res.pages.dev/logo/黑龙江卫视.png" group-title="未分类",黑龙江卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.133:8016
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://tv-res.pages.dev/logo/河北卫视.png" group-title="未分类",河北卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.148:8072
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://tv-res.pages.dev/logo/河南卫视.png" group-title="未分类",河南卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.50:8184
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://tv-res.pages.dev/logo/陕西卫视.png" group-title="未分类",陕西卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.203:8220
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://tv-res.pages.dev/logo/辽宁卫视.png" group-title="未分类",辽宁卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.210:8056
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://tv-res.pages.dev/logo/湖北卫视.png" group-title="未分类",湖北卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.138:8044
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://tv-res.pages.dev/logo/吉林卫视.png" group-title="未分类",吉林卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.240:8172
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://tv-res.pages.dev/logo/贵州卫视.png" group-title="未分类",贵州卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.149:8076
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://tv-res.pages.dev/logo/东南卫视.png" group-title="未分类",东南卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.156:8148
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://tv-res.pages.dev/logo/江西卫视.png" group-title="未分类",江西卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.123:8164
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://tv-res.pages.dev/logo/甘肃卫视.png" group-title="未分类",甘肃卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.201:8180
+#EXTINF:-1 tvg-name="旅游卫视" tvg-logo="https://tv-res.pages.dev/logo/旅游卫视.png" group-title="未分类",海南卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.205:8228
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://tv-res.pages.dev/logo/兵团卫视.png" group-title="未分类",兵团卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.168:8196
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://tv-res.pages.dev/logo/宁夏卫视.png" group-title="未分类",宁夏卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.169:8212
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://tv-res.pages.dev/logo/内蒙古卫视.png" group-title="未分类",内蒙古卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.204:8224
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://tv-res.pages.dev/logo/新疆卫视.png" group-title="未分类",新疆卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.167:8192
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://tv-res.pages.dev/logo/西藏卫视.png" group-title="未分类",西藏卫视[高清]
+http://192.168.5.1:23234/rtp/239.3.1.166:8188
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://tv-res.pages.dev/logo/云南卫视.png" group-title="未分类",云南卫视
+http://192.168.5.1:23234/rtp/239.3.1.26:8108
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://tv-res.pages.dev/logo/厦门卫视.png" group-title="未分类",厦门卫视
+http://192.168.5.1:23234/rtp/239.3.1.143:4120
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://tv-res.pages.dev/logo/山西卫视.png" group-title="未分类",山西卫视
+http://192.168.5.1:23234/rtp/239.3.1.42:8172
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://tv-res.pages.dev/logo/广西卫视.png" group-title="未分类",广西卫视
+http://192.168.5.1:23234/rtp/239.3.1.39:8300
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://tv-res.pages.dev/logo/三沙卫视.png" group-title="未分类",三沙卫视
+http://192.168.5.1:23234/rtp/239.3.1.155:4120
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://tv-res.pages.dev/logo/青海卫视.png" group-title="未分类",青海卫视
+http://192.168.5.1:23234/rtp/239.3.1.44:8184
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",朝阳融媒[高清]
+http://192.168.5.1:23234/rtp/239.3.1.163:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",通州融媒[高清]
+http://192.168.5.1:23234/rtp/239.3.1.221:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",密云电视台[高清]
+http://192.168.5.1:23234/rtp/239.3.1.154:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",房山电视台[高清]
+http://192.168.5.1:23234/rtp/239.3.1.96:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",门头沟电视台[高清]
+http://192.168.5.1:23234/rtp/239.3.1.59:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",平谷融媒[高清]
+http://192.168.5.1:23234/rtp/239.3.1.23:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",延庆电视台
+http://192.168.5.1:23234/rtp/239.3.1.187:8001
+#EXTINF:-1 tvg-name="中国交通频道" tvg-logo="https://tv-res.pages.dev/logo/中国交通频道.png" group-title="未分类",中国交通[高清]
+http://192.168.5.1:23234/rtp/239.3.1.188:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",中国天气[高清]
+http://192.168.5.1:23234/rtp/239.3.1.108:8001
+#EXTINF:-1 tvg-name="IPTV少儿动画" tvg-logo="https://tv-res.pages.dev/logo/IPTV少儿动画.png" group-title="未分类",少儿动画[高清]
+http://192.168.5.1:23234/rtp/239.3.1.199:9000
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",动画[高清]
+http://192.168.5.1:23234/rtp/239.3.1.80:4120
+#EXTINF:-1 tvg-name="IPTV热播剧场" tvg-logo="https://tv-res.pages.dev/logo/IPTV热播剧场.png" group-title="未分类",热播剧场[高清]
+http://192.168.5.1:23234/rtp/239.3.1.194:9020
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",军旅剧场[高清]
+http://192.168.5.1:23234/rtp/239.3.1.68:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",古装剧场[高清]
+http://192.168.5.1:23234/rtp/239.3.1.69:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",城市剧场[高清]
+http://192.168.5.1:23234/rtp/239.3.1.67:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",武侠剧场[高清]
+http://192.168.5.1:23234/rtp/239.3.1.90:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",魅力时尚[高清]
+http://192.168.5.1:23234/rtp/239.3.1.196:9012
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",红色影院[高清]
+http://192.168.5.1:23234/rtp/239.3.1.88:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",经典剧场[高清]
+http://192.168.5.1:23234/rtp/239.3.1.85:4120
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://tv-res.pages.dev/logo/CGTN.png" group-title="未分类",CGTN 新闻[高清]
+http://192.168.5.1:23234/rtp/239.3.1.215:4220
+#EXTINF:-1 tvg-name="CGTNDocumentary" tvg-logo="https://tv-res.pages.dev/logo/CGTNDocumentary.png" group-title="未分类",CGTN 记录[高清]
+http://192.168.5.1:23234/rtp/239.3.1.216:4220
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",CGTN 西班牙语[高清]
+http://192.168.5.1:23234/rtp/239.3.1.217:4220
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",CGTN 法语[高清]
+http://192.168.5.1:23234/rtp/239.3.1.218:4220
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",CGTN 阿拉伯语[高清]
+http://192.168.5.1:23234/rtp/239.3.1.219:4220
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",CGTN 俄语[高清]
+http://192.168.5.1:23234/rtp/239.3.1.220:4220
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",睛彩竞技[高清]
+http://192.168.5.1:23234/rtp/239.3.1.125:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",睛彩篮球[高清]
+http://192.168.5.1:23234/rtp/239.3.1.126:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",睛彩青少[高清]
+http://192.168.5.1:23234/rtp/239.3.1.127:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",睛彩广场舞[高清]
+http://192.168.5.1:23234/rtp/239.3.1.128:8001
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://tv-res.pages.dev/logo/快乐垂钓.png" group-title="未分类",四海钓鱼[高清]
+http://192.168.5.1:23234/rtp/239.3.1.164:8001
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",解密[高清]
+http://192.168.5.1:23234/rtp/239.3.1.75:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",军事[高清]
+http://192.168.5.1:23234/rtp/239.3.1.76:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",国学[高清]
+http://192.168.5.1:23234/rtp/239.3.1.77:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",墨宝[高清]
+http://192.168.5.1:23234/rtp/239.3.1.83:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",好学生[高清]
+http://192.168.5.1:23234/rtp/239.3.1.81:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",戏曲[高清]
+http://192.168.5.1:23234/rtp/239.3.1.78:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",早教[高清]
+http://192.168.5.1:23234/rtp/239.3.1.79:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",武术[高清]
+http://192.168.5.1:23234/rtp/239.3.1.87:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",爱生活[高清]
+http://192.168.5.1:23234/rtp/239.3.1.86:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",美人[高清]
+http://192.168.5.1:23234/rtp/239.3.1.73:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",美妆[高清]
+http://192.168.5.1:23234/rtp/239.3.1.72:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",足球[高清]
+http://192.168.5.1:23234/rtp/239.3.1.89:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",鉴赏[高清]
+http://192.168.5.1:23234/rtp/239.3.1.82:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",音乐现场[高清]
+http://192.168.5.1:23234/rtp/239.3.1.70:4120
+#EXTINF:-1 tvg-name="中国教育1台" tvg-logo="https://tv-res.pages.dev/logo/中国教育1台.png" group-title="未分类",CETV1[高清]
+http://192.168.5.1:23234/rtp/239.3.1.57:8152
+#EXTINF:-1 tvg-name="中国教育2台" tvg-logo="https://tv-res.pages.dev/logo/中国教育2台.png" group-title="未分类",CETV2
+http://192.168.5.1:23234/rtp/239.3.1.54:4120
+#EXTINF:-1 tvg-name="中国教育4台" tvg-logo="https://tv-res.pages.dev/logo/中国教育4台.png" group-title="未分类",CETV4
+http://192.168.5.1:23234/rtp/239.3.1.56:4120
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",金鹰卡通
+http://192.168.5.1:23234/rtp/239.3.1.51:9252
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://tv-res.pages.dev/logo/嘉佳卡通.png" group-title="未分类",嘉佳卡通
+http://192.168.5.1:23234/rtp/239.3.1.147:9268
+#EXTINF:-1 tvg-name="该频道节目单尚无" tvg-logo="https://tv-res.pages.dev/logo/该频道节目单尚无.png" group-title="未分类",山东教育
+http://192.168.5.1:23234/rtp/239.3.1.52:4120

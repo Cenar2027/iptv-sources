@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="https://tv.whyun.com/epg/51zmt.xml"
+#EXTINF:-1 tvg-id="湖北经视" tvg-name="湖北经视" tvg-logo="https://tv-res.pages.dev/logo/湖北经视.png" group-title="其它",湖北经视
+http://192.168.7.1:23234/rtp/226.0.0.19:6108
+#EXTINF:-1 tvg-id="湖北综合" tvg-name="湖北综合" tvg-logo="https://tv-res.pages.dev/logo/湖北综合.png" group-title="其它",湖北综合
+http://192.168.7.1:23234/rtp/226.0.0.20:6108
